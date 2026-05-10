@@ -1,4 +1,5 @@
 /*
+i am using code blocks print pattern using cpp language
 pattern print start 0 and start 1
 
 0  1  1  2
